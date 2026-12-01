@@ -628,7 +628,6 @@ int main()
 		window.display();
 	}
 
-	// game khatam: music band karo aur dynamic memory wapas karo
 	lvlMusic.stop();
 	for (int i = 0; i < height; i++)
 	{
